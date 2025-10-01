@@ -1,0 +1,16 @@
+Date,Libelle,Compte_debite,Compte_credite,Montant,Piece,Fournisseur
+2025-09-01,Achat papier,606300,512000,45000,FACT001,PapeterieX
+2025-09-01,Achat papier,606300,512000,45000,FACT001,PapeterieX
+2025-09-02,Frais mission,625100,512000,3200000,MISS001,EmployeY
+2025-09-03,Location voiture,613200,512000,300000,LOC001,AgenceZ
+2025-09-04,Achat machine,215400,512000,10000000,MACH001,FournisseurA
+2025-09-05,Remboursement client,512000,411000,2000000,REM001,ClientB
+2025-09-06,Vente produit,701000,512000,0,VENTE001,ClientC
+2025-09-07,Frais de douane,625100,701000,200000,DOUANE001,AgentDouane  
+2025-09-08,Paiement urgent,606300,401000,950000,URG001,FournisseurA
+2025-09-09,Maintenance serveur,615000,512000,12000000,SERV001,FournisseurIT  
+2025-09-10,Achat fourniture,606300,512000,47000,FACT002,PapeterieX
+2025-09-11,Paiement fournisseur,401000,512000,2500000,FACT003,FournisseurInconnu  
+2025-09-12,Achat câbles,215400,512000,1000,CABLE001,FournisseurX
+2025-09-13,Consulting RH,628100,512000,1500000,RH001,ConsultantY
+2025-09-14,Consulting RH,628100,512000,1500000,RH001,ConsultantY  

@@ -1,0 +1,8 @@
+Date,Libelle,Compte_debite,Compte_credite,Montant,Piece,Fournisseur
+2025-09-01,Achat papier,606300,512000,45000,FACT001,PapeterieX
+2025-09-01,Achat papier,606300,512000,45000,FACT001,PapeterieX
+2025-09-02,Frais mission,625100,512000,3200000,MISS001,EmployeY
+2025-09-03,Location voiture,613200,512000,300000,LOC001,AgenceZ
+2025-09-04,Achat machine,215400,512000,10000000,MACH001,FournisseurA
+2025-09-05,Remboursement client,512000,411000,2000000,REM001,ClientB
+2025-09-06,Vente produit,701000,512000,0,VENTE001,ClientC
